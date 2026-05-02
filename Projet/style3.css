@@ -1,0 +1,8 @@
+body {
+    background:linear-gradient(rgba(0, 0, 0, 0.651),rgba(86, 86, 143, 0.103)),
+url(./assets/img/2289675F-B94F-477D-926B-1C33A4574E6A.jpg);
+min-height: 100vh;
+background-size: cover;
+background-position: center;
+background-attachment: scroll;
+}

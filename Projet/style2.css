@@ -1,0 +1,7 @@
+body{
+background:linear-gradient(rgba(0, 0, 0, 0.199),rgba(0, 0, 1, 0.178)),
+url(./assets/img/435F3F65-3D06-4E91-BDE9-01AEF093E835.jpeg)center/cover;
+min-height: 100vh;
+/* vh= 100% de la taille de l'ecran peu importe l'ecran utilise */
+background-attachment: fixed;
+}

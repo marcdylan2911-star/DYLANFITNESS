@@ -1,0 +1,154 @@
+@font-face {
+    font-family: "Dmserif";
+    src: url(./assets/fonts/DMSerifText-Regular.ttf);
+}
+
+body{
+    font-family: "Dmserif";
+}
+h1 {
+    text-transform: uppercase;
+    font-size: 4.0rem;
+    color: rgb(255, 255, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-shadow:  2px 2px 5px rgba(0,0,0,0.7);
+margin: 0%;
+ 
+}
+h1 span {
+    color: darkcyan;
+    text-shadow:  0px 0px 20px 3px rgba(29, 197, 197, 0.575);
+    font-size: 2.0rem;
+}
+
+.preambule{
+position: relative;
+display: flex;
+align-items: center;
+padding: 0 8%;}
+
+.preambule-contents {
+    color: white;
+    text-transform:uppercase;
+    font-size: 1.0rem;
+    text-align: left;
+margin-left: 0;
+text-shadow: 5px 3px 4px rgba(0, 0, 0, 0.473);
+   
+}
+.preambule-contents h2{
+ font-size: 4.0rem;
+}
+
+.preambule-contents h2 span{
+    color: darkcyan;
+    font-size: 4.0rem;
+}
+
+.titre {
+  text-align: center;  
+  font-size: 2.0rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  
+}
+
+h3{ color: white;
+    text-transform:uppercase;
+   font-size: 4.0rem;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+text-shadow: 5px 3px 4px rgba(0, 0, 0, 0.473);
+margin-top: 0;}
+h3 span{
+ color: darkcyan;
+  font-size: 2.0rem;
+ 
+}
+
+h4{
+    text-align: center;
+    font-size: 2.0rem;
+    color: rgba(255, 255, 255, 0.877);
+    text-shadow: 5px 3px 4px rgba(0, 0, 0, 0.473);
+     background-color:rgba(2, 33, 54, 0.637) ;
+      box-shadow: 5px 5px 20px 3px rgba(57, 139, 160, 0.5);
+     border-radius:50px;
+     width: 40%;
+     text-transform: uppercase;
+}
+
+
+.start{
+    text-align: center;
+    height: auto;
+    width: 37%;
+    border-radius:50px;
+    background-color:rgba(2, 33, 54, 0.377) ;
+  /* centrer le contenu */
+    margin: auto auto;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-size: 2.0rem;
+   box-shadow: 5px 5px 20px 3px rgba(57, 139, 160, 0.5);
+   
+
+}
+.start1{
+   
+    color:rgb(255, 255, 255) ;
+    font-size: 2.0rem;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-transform: uppercase;
+      text-decoration: none;
+
+}
+
+header{
+    position: fixed;
+   background-color: rgba(0, 0, 0, 0.473);
+    width: 100%;
+    top: 0;
+    z-index: 10;
+    align-items: center;
+    display: flex;
+   gap: 50%;
+   padding: auto 5%;
+    margin: 0 auto;
+     text-transform: capitalize;
+    text-align: center;
+}
+
+nav ul {
+    display: flex; list-style: none; margin: 0%;
+    gap: 50%; 
+}
+
+.lien{
+    text-decoration: none;
+    color: white;}
+
+.objectif ul{
+font-size: 2.0rem;
+text-align: center;;
+text-decoration: none;
+list-style: none;}
+
+.objectif li{
+margin-bottom: 30px;
+}
+
+
+
+.link {
+    
+    text-decoration: none;
+    color: white;
+    background-color:rgba(2, 33, 54, 0.377) ; 
+     box-shadow: 5px 5px 20px 3px rgba(57, 139, 160, 0.5);
+    padding: 10px 20px;
+    border-radius: 20px;
+    width: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+
+    

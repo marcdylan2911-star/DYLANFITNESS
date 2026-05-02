@@ -1,0 +1,65 @@
+@font-face {
+    font-family: "FugazOne";
+    src: url(./assets/fonts/FugazOne-Regular.ttf);}
+
+body{
+    background-color: white;
+    font-family: "FugazOne";
+
+}
+h1{
+    font-size: 2.0rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:rgba(2, 33, 54, 0.938)  ;
+    color: white;
+    border-radius: 40px;
+    padding: 10px 20px; 
+    width: 40%;
+    text-align: center;
+    margin: 30px auto;
+}
+
+h2{
+    font-size: 1.0rem;
+    color: black;
+    margin-left: 15px;
+    text-transform: uppercase;
+    border-color: white;
+}
+
+
+h3{
+     text-align: center;
+     color: (2, 33, 54, 0.938)  ;
+       margin: 0 auto;
+       text-transform: uppercase;
+       font-size: 1.0rem;
+       border: 1px solid darkcyan;
+       padding: 10px 20px;
+
+}
+
+.exercices {
+    display: flex;
+    align-items: center;
+    gap: 200px;
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.5rem;
+
+}
+
+.exercices img {
+    width: 10%;
+    height: 100px;
+    border-radius: 40px;
+    border: 1px solid darkcyan;
+}
+
+hr {
+    width: 90%;
+    color: darkcyan;
+}
+
+
+
